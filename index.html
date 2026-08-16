@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Information Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f2f2f2;
+            padding-top: 60px;
+        }
+
+        #infoForm {
+            background: white;
+            width: 300px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px #aaa;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px 25px;
+            cursor: pointer;
+        }
+
+        #prank {
+            display: none;
+        }
+
+        #prankImage {
+            width: 40%;
+            max-width: 400px;
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form id="infoForm">
+
+        <h2>Enter Your Information</h2>
+
+        <input type="text" placeholder="Name" required>
+
+        <input type="text" placeholder="Age" required>
+
+        <input type="text" placeholder="Grade & Section" required>
+
+        <br>
+
+        <button type="submit">Enter</button>
+
+    </form>
+
+    <div id="prank">
+
+        <h1> JOKE! JOKE! JOKEEEEE!, LOKO!</h1>
+
+        <h2>Nag hintay kaba? 
+            wag ka ng umasa pa sakanya
+            dahil sasaktan ka lang din
+            naman niyan sa huli, mag tikol
+            nalang tayo araw araw. Wag 
+            nating pilitin ang taong 
+            ayaw naman satin, ang importante
+            badap ka.😭😭</h2>
+
+        <img src="https://i.imgflip.com/ayymjj.jpg"
+             alt="Sad Peter Parker"
+             style="width:60%; max-width:600px; border-radius:15px;">
+</div>
+    </div>
+
+    <script>
+
+        const form = document.getElementById("infoForm");
+        const prank = document.getElementById("prank");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            form.style.display = "none";
+
+            prank.style.display = "block";
+
+        });
+
+    </script>
+
+</body>
+          </html>
